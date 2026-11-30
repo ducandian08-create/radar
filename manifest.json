@@ -1,0 +1,15 @@
+{
+  "name": "期权挤压与跨尺度雷达",
+  "short_name": "期权雷达",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b101b",
+  "theme_color": "#0b101b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
