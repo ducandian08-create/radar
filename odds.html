@@ -83,6 +83,11 @@ td:last-child,th:last-child{padding-right:14px}
 <details><summary>这份报告怎么读</summary><blockquote><p>这份报告接在 期权爆发预测 后面。合约是它锁定的，爆发的定义和它一样：窗口里至少有一天，期权当天最高价比前一天收盘高 50% 以上。</p><p>概率不是打分打出来的：拿每只股票自己过去每一天的走法（最高、最低、收盘），给下一周模拟 6000 条走法，一条一条数出来。</p><p>同一张合约用三种算法各算一遍：</p><p>按期权现在的价钱算：波动的大小从这张期权的价钱倒推。按这个算法，买期权本来就该不赚不亏，它是用来对照的。</p><p>按四个尺度的波动预测算：波动的大小用后面“四个尺度的波动预测”那一节的预测。主要看这一种。</p><p>按最近 20 天原样重演算：把最近 20 个交易日再抽一遍。波动刚刚很大的时候，这一种偏乐观。</p><p>三种算法都不带方向：假设正股下周涨和跌的机会一样。方向由你判断，这个工具不替你判断。</p><p>赔率按一条能照着下单的规则算：按中间价买进，涨到买进价的 1.5 倍就挂单卖出；没到，第 4 个交易日收盘卖出。表里凡是写“算价差”的，是买在卖价、卖在买价。</p><p>这一章是锁定那天写的，以后不改。窗口里每个交易日的进展，接着写在后面的“续写”里。</p></blockquote></details>
 <p class="foot">由 期权概率赔率\odds_engine.py 生成。只算概率和赔率，不推荐买卖。</p>
 </div>
-<div class="bottom-nav" style="grid-template-columns:repeat(5,1fr)"><a class="nav-btn" href="index.html#pred"><span class="nav-ico">🎯</span>精选与挤压</a><a class="nav-btn" href="index.html#term"><span class="nav-ico">🐋</span>跨期大单</a><a class="nav-btn" href="index.html#rec"><span class="nav-ico">⚖️</span>对账背离</a><a class="nav-btn" href="index.html#all"><span class="nav-ico">🧭</span>154全景</a><span class="nav-btn active"><span class="nav-ico">🎲</span>概率赔率</span></div>
+<div class="bottom-nav" style="grid-template-columns:repeat(5,1fr)"><a class="nav-btn" href="radar.html#pred"><span class="nav-ico">🎯</span>精选与挤压</a><a class="nav-btn" href="radar.html#term"><span class="nav-ico">🐋</span>跨期大单</a><a class="nav-btn" href="radar.html#rec"><span class="nav-ico">⚖️</span>对账背离</a><a class="nav-btn" href="radar.html#all"><span class="nav-ico">🧭</span>154全景</a><span class="nav-btn active"><span class="nav-ico">🎲</span>概率赔率</span></div>
+<!-- 回到今天的面板 -->
+<script>(function(){var n=document.querySelector(".bottom-nav");if(!n)return;
+var a=document.createElement("a");a.className="nav-btn";a.href="radar.html";a.style.textDecoration="none";
+a.innerHTML='<span class="nav-ico">📋</span>今天';n.insertBefore(a,n.firstChild);
+n.style.gridTemplateColumns="repeat("+n.children.length+",1fr)";})();</script>
 </body>
 </html>
