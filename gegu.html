@@ -71,6 +71,11 @@ function ggOpen(){
 window.addEventListener("hashchange",ggShow);
 </script>
 <script>ggOpen();</script>
+<!-- 结论版导航 开始 -->
+<style>.bottom-nav{display:none!important}.jl-nav{position:fixed;bottom:0;left:0;right:0;z-index:70;background:rgba(13,19,33,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid #253252;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 4px max(8px,env(safe-area-inset-bottom)) 4px}.jl-nav a{display:block;text-align:center;color:#94a3b8;font-size:12px;font-weight:600;padding:4px 0;text-decoration:none;user-select:none}.jl-nav a.active{color:#38bdf8}.jl-nav .ico{font-size:19px;display:block;margin-bottom:1px}</style>
+<div class="jl-nav"><a href="jielun.html"><span class="ico">📌</span>结论</a><a href="jielun.html#dapan"><span class="ico">🌐</span>大盘</a><a href="jielun.html#duizhang"><span class="ico">⚖️</span>对账</a><a href="jielun.html#gongju" class="active"><span class="ico">🧰</span>全部工具</a></div>
+<script>(function(){window.addEventListener("hashchange",function(){var h="";try{h=decodeURIComponent((location.hash||"").slice(1));}catch(e){}var b=document.querySelectorAll(".bottom-nav .nav-btn");for(var i=0;i<b.length;i++){if(b[i].dataset&&b[i].dataset.tab===h){b[i].click();break;}}});})();</script>
+<!-- 结论版导航 结束 -->
 <!-- 回到今天的面板 -->
 <script>(function(){var n=document.querySelector(".bottom-nav");if(!n)return;
 var a=document.createElement("a");a.className="nav-btn";a.href="index.html#today";a.style.textDecoration="none";
